@@ -4,23 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página principal</title>
-    <link rel="stylesheet" href="../static/style.css">
+    <link rel="stylesheet" href="../static/equipe.css">
 </head>
 <body class="body-index">
-    <header>
-        <nav>
-            <a href="/">Home</a>
+    <header class="cabecalho">
+        <a href="/" class="logo-link">
+            <img src="../static/img/logo.png" alt="Logo do ..." class="logo">
+        </a>
+        <nav class="menu">
+            <a href="/equipe">Equipe</a>
         </nav>
     </header>
 
-    <div>
-        <h1></h1>
-        <img src="../static/img/" alt="Logo do ...">
-        <p></p>
-    </div>
+    <main class="container">
+        <img src="../static/img/banner.png" alt="Imagem de destaque" class="imagem-destaque">
+        
+        <div class="textos">
+            <h1>Conheça a nossa equipe</h1>
+            <p>Lore.</p>
+        </div>
+    </main>
 
     <footer>
-        <p>&copy; {{ anoAtual}} - Todos os direitos reservados</p>
+        <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
     </footer>
 </body>
 </html>
