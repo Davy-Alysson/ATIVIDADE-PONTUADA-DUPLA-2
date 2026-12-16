@@ -1,0 +1,28 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    text-align: left;
+    width: 130px;
+}
+
+
+
+nav {
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    padding: 15px;
+    width: 100%;
+    bottom: 0;
+}
+
